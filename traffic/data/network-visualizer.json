@@ -579,11 +579,15 @@
     "2026-11-28": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-11-29": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "totals": {
-    "uniques": 72,
-    "views": 202,
+    "uniques": 73,
+    "views": 203,
     "visitors_excluding_owner": 20
   },
   "tracking_since": "2026-07-07"

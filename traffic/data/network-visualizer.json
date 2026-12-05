@@ -595,12 +595,20 @@
     "2026-12-02": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-12-03": {
+      "count": 3,
+      "uniques": 3
+    },
+    "2026-12-04": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "totals": {
-    "uniques": 81,
-    "views": 211,
-    "visitors_excluding_owner": 26
+    "uniques": 84,
+    "views": 214,
+    "visitors_excluding_owner": 28
   },
   "tracking_since": "2026-07-07"
 }

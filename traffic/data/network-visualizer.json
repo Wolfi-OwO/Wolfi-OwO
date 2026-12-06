@@ -603,12 +603,16 @@
     "2026-12-04": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-05": {
+      "count": 15,
+      "uniques": 12
     }
   },
   "totals": {
-    "uniques": 84,
-    "views": 214,
-    "visitors_excluding_owner": 28
+    "uniques": 96,
+    "views": 229,
+    "visitors_excluding_owner": 39
   },
   "tracking_since": "2026-07-07"
 }

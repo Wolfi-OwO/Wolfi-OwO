@@ -56,6 +56,62 @@ Zero-dependency project scaffolder. One command, a working stack — Express wit
 <tr>
 <td width="50%" valign="top">
 
+### [Metrion](https://github.com/Wolfi-OwO/metrion)
+
+Self-hosted metrics and uptime monitoring — send numbers to one ingest API and read them back as charts, stored in PostgreSQL and TimescaleDB.
+
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178c6?logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/-React-61dafb?logo=react&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?logo=postgresql&logoColor=white)
+
+[![Live](https://img.shields.io/badge/live-metrion.woofi--developments.at-success?logo=icloud&logoColor=white)](https://metrion.woofi-developments.at)
+
+</td>
+<td width="50%" valign="top">
+
+### [Burrow](https://github.com/Wolfi-OwO/burrow)
+
+Private self-hosted file drive with vision-based auto-sorting into a category tree you define.
+
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178c6?logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/-React-61dafb?logo=react&logoColor=black)
+![Docker](https://img.shields.io/badge/-Docker-2496ed?logo=docker&logoColor=white)
+
+[![Live](https://img.shields.io/badge/live-burrow.woofi--developments.at-success?logo=icloud&logoColor=white)](https://burrow.woofi-developments.at)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [NutriLens](https://github.com/Wolfi-OwO/nutrilens)
+
+AI-assisted nutrition tracking with a food-recognition inference service kept isolated from user data by design.
+
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178c6?logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/-React-61dafb?logo=react&logoColor=black)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?logo=fastapi&logoColor=white)
+
+[![Live](https://img.shields.io/badge/live-nutrilens.woofi--developments.at-success?logo=icloud&logoColor=white)](https://nutrilens.woofi-developments.at)
+
+</td>
+<td width="50%" valign="top">
+
+### [LearnSphere](https://github.com/Wolfi-OwO/learnsphere)
+
+E-learning platform for practising skills, topics, and school subjects — course catalog, progress tracking, and interactive materials.
+
+![JavaScript](https://img.shields.io/badge/-JavaScript-f7df1e?logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/-React-61dafb?logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/-Vite-646cff?logo=vite&logoColor=white)
+
+![Visitors](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Wolfi-OwO/Wolfi-OwO/main/traffic/badges/learnsphere.json)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### [image-upscaler](https://github.com/Wolfi-OwO/cli-image-upscaler)
 
 AI-powered CLI upscaling (2×–16×) via Real-ESRGAN, with GFPGAN face restoration, batch processing, and GPU acceleration. Runs **100% locally** — no cloud, no uploads.
@@ -83,31 +139,14 @@ Personal developer portfolio with a live status/uptime monitor — React fronten
 
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
 
-### [LearnSphere](https://github.com/Wolfi-OwO/learnsphere)
-
-E-learning platform for practising skills, topics, and school subjects — course catalog, progress tracking, and interactive materials.
-
-![JavaScript](https://img.shields.io/badge/-JavaScript-f7df1e?logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/-React-61dafb?logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/-Vite-646cff?logo=vite&logoColor=white)
-
-![Visitors](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Wolfi-OwO/Wolfi-OwO/main/traffic/badges/learnsphere.json)
-
-</td>
-<td width="50%" valign="top">
-
-### More
-
-Additional projects and experiments are added continuously — including Discord bots and game-related systems.
-
-[![All repositories](https://img.shields.io/badge/browse-all_repositories-181717?logo=github&logoColor=white)](https://github.com/Wolfi-OwO?tab=repositories)
-
-</td>
-</tr>
 </table>
+
+<div align="center">
+
+More small tools and experiments are on the [repository list](https://github.com/Wolfi-OwO?tab=repositories).
+
+</div>
 
 ---
 

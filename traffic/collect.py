@@ -21,6 +21,16 @@ REPOS = [
     "cli-image-upscaler",
     "Wolfi-OwO",
     "learnsphere",
+    "metrion",
+    "nutrilens",
+    "burrow",
+    "weather-cli",
+    "pandoc-documentation-creator",
+    "pandoc-presentation-creator",
+    "ml-visualizer",
+    "dev-utilities",
+    "hypr-desktop",
+    "alpinfex",
 ]
 
 ROOT = pathlib.Path(__file__).parent

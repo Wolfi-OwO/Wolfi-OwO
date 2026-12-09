@@ -2,7 +2,7 @@
 
 # Wolfi
 
-**Informatics student & developer** — practical software systems, web applications, and automation tools.
+**Developer, computer science graduate (HTL Villach)** — practical software systems, web applications, and automation tools.
 
 <!-- Stats below are collected daily by .github/workflows/traffic.yml -->
 ![Contributions](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Wolfi-OwO/Wolfi-OwO/main/traffic/badges/contributions.json)

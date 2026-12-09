@@ -10,8 +10,7 @@
 ![Pull requests](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Wolfi-OwO/Wolfi-OwO/main/traffic/badges/pullrequests.json)
 ![Projects](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Wolfi-OwO/Wolfi-OwO/main/traffic/badges/projects.json)
 ![Visitors](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Wolfi-OwO/Wolfi-OwO/main/traffic/badges/Wolfi-OwO.json)
-![Profile views](https://komarev.com/ghpvc/?username=Wolfi-OwO&label=Profile%20views&color=blue)
-![Views](https://hits.sh/github.com/Wolfi-OwO/Wolfi-OwO.svg?label=repo%20views&color=2f6f9f)
+![Profile views](https://www.woofi-developments.at/api/views/Wolfi-OwO.svg?label=Profile%20views)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-woofi--developments.at-0a7ea4?logo=googlechrome&logoColor=white)](https://www.woofi-developments.at)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kofler-phillip-8666ab338)

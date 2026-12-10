@@ -1,0 +1,29 @@
+name: Lint
+
+# Part of the same pipeline shape as NetViz and the portfolio: Lint, CI, Security, Container scan, Release.
+# This repo has no image or release to ship, so only the stages that apply are here.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: lint-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    name: Lint (ruff)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install ruff
+      # Syntax errors and undefined or unused names; style stays the author's call.
+      - run: ruff check --select E9,F .

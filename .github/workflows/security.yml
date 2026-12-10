@@ -1,0 +1,108 @@
+name: Security
+
+# The same checks in every repo: secrets, dependencies and static analysis. The container
+# images are scanned in container-scan.yml. Keep this file identical across the apps and
+# change only the CodeQL languages.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    # Weekly scan to catch newly-disclosed CVEs / newly-committed secrets.
+    - cron: "17 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  gitleaks:
+    name: Secret scan (gitleaks)
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Install gitleaks
+        env:
+          # An unauthenticated call to the releases API is rate-limited per runner address and answers 403 often
+          # enough to fail the scan on an unrelated change; the token lifts that limit.
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          # Downloaded to a file with retries: GitHub's download host drops connections now and then, and a piped
+          # `curl | tar` turned every such hiccup into a failed secret scan on an unrelated change.
+          RETRY=(--retry 6 --retry-all-errors --retry-delay 5)
+          VERSION="$(curl -sSf "${RETRY[@]}" -H "Authorization: Bearer ${GITHUB_TOKEN}" https://api.github.com/repos/gitleaks/gitleaks/releases/latest | jq -r .tag_name | tr -d v)"
+          curl -sSfL "${RETRY[@]}" -o gitleaks.tar.gz \
+            "https://github.com/gitleaks/gitleaks/releases/download/v${VERSION}/gitleaks_${VERSION}_linux_x64.tar.gz"
+          tar -xzf gitleaks.tar.gz gitleaks
+          sudo mv gitleaks /usr/local/bin/gitleaks
+
+      # --no-git is load-bearing: `gitleaks detect` (no flag) only scans
+      # committed git history and would pass a file that was never
+      # committed untouched. Scanning the working tree instead catches
+      # secrets before they're ever committed.
+      - name: Run gitleaks (working tree, not git history)
+        run: gitleaks detect --no-git --source . --redact --verbose
+
+  trivy-fs:
+    name: Trivy filesystem scan
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      security-events: write
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Run Trivy (filesystem, SARIF)
+        uses: aquasecurity/trivy-action@v0.36.0
+        with:
+          scan-type: fs
+          scan-ref: .
+          format: sarif
+          output: trivy-fs.sarif
+          severity: CRITICAL,HIGH,MEDIUM
+          ignore-unfixed: true
+
+      - name: Upload SARIF to code scanning
+        if: always() && hashFiles('trivy-fs.sarif') != ''
+        uses: github/codeql-action/upload-sarif@v4
+        with:
+          sarif_file: trivy-fs.sarif
+          category: trivy-fs
+
+      # A second, gating run: the first only reports, this one fails the build on HIGH or CRITICAL.
+      - name: Run Trivy (filesystem, gate)
+        uses: aquasecurity/trivy-action@v0.36.0
+        with:
+          scan-type: fs
+          scan-ref: .
+          format: table
+          severity: CRITICAL,HIGH
+          ignore-unfixed: true
+          exit-code: "1"
+
+  codeql:
+    name: CodeQL analysis
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      security-events: write
+    strategy:
+      fail-fast: false
+      matrix:
+        language: [python]
+    steps:
+      - uses: actions/checkout@v7
+      - name: Initialize CodeQL
+        uses: github/codeql-action/init@v4
+        with:
+          languages: ${{ matrix.language }}
+      - name: Perform CodeQL analysis
+        uses: github/codeql-action/analyze@v4
+        with:
+          category: "/language:${{ matrix.language }}"

@@ -1,0 +1,66 @@
+{
+  "days": {
+    "2026-11-25": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-11-26": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-11-27": {
+      "count": 2,
+      "uniques": 1
+    },
+    "2026-11-28": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-11-29": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-11-30": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-01": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-02": {
+      "count": 8,
+      "uniques": 6
+    },
+    "2026-12-03": {
+      "count": 4,
+      "uniques": 4
+    },
+    "2026-12-04": {
+      "count": 3,
+      "uniques": 3
+    },
+    "2026-12-05": {
+      "count": 11,
+      "uniques": 11
+    },
+    "2026-12-06": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-07": {
+      "count": 7,
+      "uniques": 7
+    },
+    "2026-12-08": {
+      "count": 3,
+      "uniques": 3
+    }
+  },
+  "totals": {
+    "uniques": 36,
+    "views": 39,
+    "visitors_excluding_owner": 28
+  },
+  "tracking_since": "2026-11-25"
+}

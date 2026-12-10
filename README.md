@@ -10,8 +10,6 @@
 ![Pull requests](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Wolfi-OwO/Wolfi-OwO/main/traffic/badges/pullrequests.json)
 ![Projects](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Wolfi-OwO/Wolfi-OwO/main/traffic/badges/projects.json)
 ![Visitors](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Wolfi-OwO/Wolfi-OwO/main/traffic/badges/Wolfi-OwO.json)
-![Profile views](https://komarev.com/ghpvc/?username=Wolfi-OwO&label=Profile%20views&color=blue)
-![Views](https://hits.sh/github.com/Wolfi-OwO/Wolfi-OwO.svg?label=repo%20views&color=2f6f9f)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-woofi--developments.at-0a7ea4?logo=googlechrome&logoColor=white)](https://www.woofi-developments.at)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kofler-phillip-8666ab338)
@@ -66,6 +64,7 @@ Self-hosted metrics and uptime monitoring — send numbers to one ingest API and
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?logo=postgresql&logoColor=white)
 
 [![Live](https://img.shields.io/badge/live-metrion.woofi--developments.at-success?logo=icloud&logoColor=white)](https://metrion.woofi-developments.at)
+![Visitors](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Wolfi-OwO/Wolfi-OwO/main/traffic/badges/metrion.json)
 
 </td>
 <td width="50%" valign="top">
@@ -79,6 +78,7 @@ Private self-hosted file drive with vision-based auto-sorting into a category tr
 ![Docker](https://img.shields.io/badge/-Docker-2496ed?logo=docker&logoColor=white)
 
 [![Live](https://img.shields.io/badge/live-burrow.woofi--developments.at-success?logo=icloud&logoColor=white)](https://burrow.woofi-developments.at)
+![Visitors](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Wolfi-OwO/Wolfi-OwO/main/traffic/badges/burrow.json)
 
 </td>
 </tr>
@@ -94,6 +94,7 @@ AI-assisted nutrition tracking with a food-recognition inference service kept is
 ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?logo=fastapi&logoColor=white)
 
 [![Live](https://img.shields.io/badge/live-nutrilens.woofi--developments.at-success?logo=icloud&logoColor=white)](https://nutrilens.woofi-developments.at)
+![Visitors](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Wolfi-OwO/Wolfi-OwO/main/traffic/badges/nutrilens.json)
 
 </td>
 <td width="50%" valign="top">

@@ -631,11 +631,19 @@
     "2026-12-11": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-12": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-13": {
+      "count": 2,
+      "uniques": 1
     }
   },
   "totals": {
-    "uniques": 110,
-    "views": 273,
+    "uniques": 111,
+    "views": 275,
     "visitors_excluding_owner": 49
   },
   "tracking_since": "2026-07-07"

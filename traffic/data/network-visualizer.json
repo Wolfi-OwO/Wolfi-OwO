@@ -639,12 +639,20 @@
     "2026-12-13": {
       "count": 2,
       "uniques": 1
+    },
+    "2026-12-14": {
+      "count": 2,
+      "uniques": 2
+    },
+    "2026-12-15": {
+      "count": 7,
+      "uniques": 1
     }
   },
   "totals": {
-    "uniques": 111,
-    "views": 275,
-    "visitors_excluding_owner": 49
+    "uniques": 114,
+    "views": 284,
+    "visitors_excluding_owner": 50
   },
   "tracking_since": "2026-07-07"
 }

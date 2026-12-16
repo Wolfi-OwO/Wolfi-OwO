@@ -75,11 +75,19 @@
     "2026-12-13": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-14": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-12-15": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "totals": {
-    "uniques": 1,
-    "views": 1,
+    "uniques": 2,
+    "views": 2,
     "visitors_excluding_owner": 0
   },
   "tracking_since": "2026-11-25"

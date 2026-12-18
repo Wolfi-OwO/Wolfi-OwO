@@ -24,6 +24,7 @@ REPOS = [
     "metrion",
     "nutrilens",
     "burrow",
+    "kontor",
     "weather-cli",
     "pandoc-documentation-creator",
     "pandoc-presentation-creator",

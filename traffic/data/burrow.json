@@ -91,12 +91,16 @@
     "2026-12-17": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-18": {
+      "count": 3,
+      "uniques": 2
     }
   },
   "totals": {
-    "uniques": 48,
-    "views": 83,
-    "visitors_excluding_owner": 33
+    "uniques": 50,
+    "views": 86,
+    "visitors_excluding_owner": 34
   },
   "tracking_since": "2026-11-25"
 }

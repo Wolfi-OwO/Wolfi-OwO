@@ -659,11 +659,15 @@
     "2026-12-18": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-19": {
+      "count": 4,
+      "uniques": 1
     }
   },
   "totals": {
-    "uniques": 38,
-    "views": 261,
+    "uniques": 39,
+    "views": 265,
     "visitors_excluding_owner": 10
   },
   "tracking_since": "2026-07-07"

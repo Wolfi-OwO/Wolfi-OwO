@@ -663,11 +663,15 @@
     "2026-12-19": {
       "count": 6,
       "uniques": 5
+    },
+    "2026-12-20": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "totals": {
-    "uniques": 94,
-    "views": 630,
+    "uniques": 95,
+    "views": 631,
     "visitors_excluding_owner": 27
   },
   "tracking_since": "2026-07-07"

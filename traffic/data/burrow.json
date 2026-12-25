@@ -111,11 +111,19 @@
     "2026-12-22": {
       "count": 18,
       "uniques": 18
+    },
+    "2026-12-23": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-24": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "totals": {
-    "uniques": 73,
-    "views": 114,
+    "uniques": 74,
+    "views": 115,
     "visitors_excluding_owner": 54
   },
   "tracking_since": "2026-11-25"

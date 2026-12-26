@@ -99,21 +99,6 @@ AI-assisted nutrition tracking with a food-recognition inference service kept is
 </td>
 <td width="50%" valign="top">
 
-### [LearnSphere](https://github.com/Wolfi-OwO/learnsphere)
-
-E-learning platform for practising skills, topics, and school subjects — course catalog, progress tracking, and interactive materials.
-
-![JavaScript](https://img.shields.io/badge/-JavaScript-f7df1e?logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/-React-61dafb?logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/-Vite-646cff?logo=vite&logoColor=white)
-
-![Visitors](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Wolfi-OwO/Wolfi-OwO/main/traffic/badges/learnsphere.json)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 ### [image-upscaler](https://github.com/Wolfi-OwO/cli-image-upscaler)
 
 AI-powered CLI upscaling (2×–16×) via Real-ESRGAN, with GFPGAN face restoration, batch processing, and GPU acceleration. Runs **100% locally** — no cloud, no uploads.
@@ -126,6 +111,8 @@ AI-powered CLI upscaling (2×–16×) via Real-ESRGAN, with GFPGAN face restorat
 ![Visitors](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Wolfi-OwO/Wolfi-OwO/main/traffic/badges/cli-image-upscaler.json)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [Portfolio](https://github.com/Wolfi-OwO/portfolio-webpage)
@@ -141,7 +128,6 @@ Personal developer portfolio with a live status/uptime monitor — React fronten
 
 </td>
 </tr>
-
 </table>
 
 <div align="center">

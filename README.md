@@ -1,5 +1,3 @@
-<p align="center"><img src=".github/brand/cover.png" alt="Wolfi, developer from Carinthia" width="100%"></p>
-
 <div align="center">
 
 # <img src=".github/brand/icon.png" width="32" height="32" alt=""> Wolfi

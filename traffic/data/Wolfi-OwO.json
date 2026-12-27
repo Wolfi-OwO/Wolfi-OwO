@@ -687,11 +687,15 @@
     "2026-12-25": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-26": {
+      "count": 2,
+      "uniques": 1
     }
   },
   "totals": {
-    "uniques": 12,
-    "views": 23,
+    "uniques": 13,
+    "views": 25,
     "visitors_excluding_owner": 0
   },
   "tracking_since": "2026-07-07"

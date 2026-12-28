@@ -691,12 +691,16 @@
     "2026-12-26": {
       "count": 147,
       "uniques": 91
+    },
+    "2026-12-27": {
+      "count": 86,
+      "uniques": 51
     }
   },
   "totals": {
-    "uniques": 239,
-    "views": 528,
-    "visitors_excluding_owner": 164
+    "uniques": 290,
+    "views": 614,
+    "visitors_excluding_owner": 214
   },
   "tracking_since": "2026-07-07"
 }

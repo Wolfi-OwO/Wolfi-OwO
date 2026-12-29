@@ -32,6 +32,7 @@ REPOS = [
     "dev-utilities",
     "hypr-desktop",
     "alpinfex",
+    "memo",
 ]
 
 ROOT = pathlib.Path(__file__).parent
@@ -134,6 +135,7 @@ def main():
     DATA.mkdir(parents=True, exist_ok=True)
     BADGES.mkdir(parents=True, exist_ok=True)
     failed = []
+    everywhere = 0
 
     for repo in REPOS:
         store_path = DATA / f"{repo}.json"
@@ -167,6 +169,7 @@ def main():
         # we genuinely didn't visit; over months that beats inflating by ~365.
         visitors = sum(max(0, d["uniques"] - 1) for d in store["days"].values())
 
+        everywhere += visitors
         store["totals"] = {
             "views": total_views,
             "uniques": total_uniques,
@@ -177,6 +180,12 @@ def main():
         store_path.write_text(json.dumps(store, indent=2, sort_keys=True) + "\n")
         write_badge(repo, "visitors", f"{visitors:,}", color(visitors))
         print(f"{repo}: {visitors} visitors (raw: {total_views} views / {total_uniques} uniques)")
+
+    # The profile page itself is not in GitHub's traffic API (only the repository of the same
+    # name is), so the header shows visitors across all project pages instead. A partial run
+    # would understate it, so the old figure stays then.
+    if not failed:
+        write_badge("visitors", "project visitors", f"{everywhere:,}", color(everywhere))
 
     try:
         collect_profile()

@@ -85,16 +85,16 @@ Private self-hosted file drive with vision-based auto-sorting into a category tr
 <tr>
 <td width="50%" valign="top">
 
-### [NutriLens](https://github.com/Wolfi-OwO/nutrilens)
+### [ML Visualizer](https://github.com/Wolfi-OwO/ml-visualizer)
 
-AI-assisted nutrition tracking with a food-recognition inference service kept isolated from user data by design.
+Four classic machine learning algorithms, explained by watching them run. Every plot is live, so you can change a value and see what happens.
 
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178c6?logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/-React-61dafb?logo=react&logoColor=black)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?logo=fastapi&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776ab?logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/-Streamlit-ff4b4b?logo=streamlit&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ed?logo=docker&logoColor=white)
 
-[![Live](https://img.shields.io/badge/live-nutrilens.woofi--developments.at-success?logo=icloud&logoColor=white)](https://nutrilens.woofi-developments.at)
-![Visitors](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Wolfi-OwO/Wolfi-OwO/main/traffic/badges/nutrilens.json)
+[![Live](https://img.shields.io/badge/live-app.ml--visualizer.at-success?logo=icloud&logoColor=white)](https://app.ml-visualizer.at)
+![Visitors](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Wolfi-OwO/Wolfi-OwO/main/traffic/badges/ml-visualizer.json)
 
 </td>
 <td width="50%" valign="top">

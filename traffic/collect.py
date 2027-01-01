@@ -22,7 +22,6 @@ REPOS = [
     "Wolfi-OwO",
     "learnsphere",
     "metrion",
-    "nutrilens",
     "burrow",
     "kontor",
     "weather-cli",

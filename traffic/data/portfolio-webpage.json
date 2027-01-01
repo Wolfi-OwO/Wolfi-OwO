@@ -707,12 +707,16 @@
     "2026-12-30": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-12-31": {
+      "count": 6,
+      "uniques": 6
     }
   },
   "totals": {
-    "uniques": 135,
-    "views": 718,
-    "visitors_excluding_owner": 60
+    "uniques": 141,
+    "views": 724,
+    "visitors_excluding_owner": 65
   },
   "tracking_since": "2026-07-07"
 }
